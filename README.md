@@ -1,6 +1,6 @@
 # Pedra, Papel e Tesoura
 
-Meu primeiro projeto de programação!
+Primeiro projeto de programação!
 
 ## Sobre o projeto
 
