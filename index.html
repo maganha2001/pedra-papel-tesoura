@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pedra, Papel e Tesoura</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Pedra, Papel e Tesoura 🎮</h1>
+
+        <p class="subtitulo">
+            Escolha uma opção para jogar!
+        </p>
+
+        <!-- BOTÕES DO JOGO -->
+
+        <div class="opcoes">
+
+            <button onclick="jogar('pedra')">
+                🪨 Pedra
+            </button>
+
+            <button onclick="jogar('papel')">
+                📄 Papel
+            </button>
+
+            <button onclick="jogar('tesoura')">
+                ✂️ Tesoura
+            </button>
+
+        </div>
+
+        <!-- RESULTADO -->
+
+        <div class="resultado-container">
+
+            <h2 id="resultado" aria-live="polite"></h2>
+
+        </div>
+
+        <!-- PLACAR -->
+
+        <h2 class="titulo-placar">🏆 Placar</h2>
+
+        <div class="placar">
+
+            <div class="card vitorias">
+
+                <h3>Vitórias</h3>
+
+                <span id="vitorias">0</span>
+
+            </div>
+
+            <div class="card derrotas">
+
+                <h3>Derrotas</h3>
+
+                <span id="derrotas">0</span>
+
+            </div>
+
+            <div class="card empates">
+
+                <h3>Empates</h3>
+
+                <span id="empates">0</span>
+
+            </div>
+
+        </div>
+
+        <!-- REINICIAR -->
+
+        <button class="reiniciar" onclick="reiniciarJogo()">
+            🔄 Reiniciar Jogo
+        </button>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
