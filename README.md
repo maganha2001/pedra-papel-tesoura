@@ -1,17 +1,11 @@
 # Pedra, Papel e Tesoura
 
-Primeiro projeto de programação!
-
 ## Sobre o projeto
 
-Um jogo de Pedra, Papel e Tesoura desenvolvido durante minha jornada de aprendizado em programação.
+Baby steps em programação
 
 ## Tecnologias
 
 - HTML
 - CSS
 - JavaScript
-
-## Status
-
-Em desenvolvimento.
